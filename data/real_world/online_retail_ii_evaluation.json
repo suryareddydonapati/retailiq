@@ -1,0 +1,188 @@
+{
+  "data_source": "uci_online_retail_ii",
+  "model_name": "RandomForestRegressor",
+  "candidate_models": [
+    "Naive lag_1",
+    "KNeighborsRegressor",
+    "RandomForestRegressor",
+    "MLPRegressor"
+  ],
+  "model_configuration": {
+    "KNeighborsRegressor": {
+      "n_neighbors": 8,
+      "weights": "distance",
+      "p": 2
+    },
+    "RandomForestRegressor": {
+      "n_estimators": 180,
+      "max_depth": null,
+      "min_samples_leaf": 2
+    },
+    "MLPRegressor": {
+      "hidden_layer_sizes": [
+        8,
+        4
+      ],
+      "alpha": 0.1,
+      "max_iter": 1000
+    }
+  },
+  "validation_cutoff": "2011-03-21",
+  "training_cutoff": "2011-07-16",
+  "train_rows": 585,
+  "validation_rows": 117,
+  "test_rows": 147,
+  "metrics": {
+    "Naive lag_1": {
+      "mae": 11948.00680272109,
+      "rmse": 15110.342660791337
+    },
+    "KNeighborsRegressor": {
+      "mae": 6922.455528092819,
+      "rmse": 10868.923996234247
+    },
+    "RandomForestRegressor": {
+      "mae": 6339.18845242049,
+      "rmse": 10056.159097546652
+    },
+    "MLPRegressor": {
+      "mae": 8571.999673378916,
+      "rmse": 12738.669845282155
+    }
+  },
+  "selection_metrics": {
+    "Naive lag_1": {
+      "mae": 7383.307692307692,
+      "rmse": 9407.062385596033
+    },
+    "KNeighborsRegressor": {
+      "mae": 4559.504960458527,
+      "rmse": 6414.395780221786
+    },
+    "RandomForestRegressor": {
+      "mae": 4236.9232200703955,
+      "rmse": 5927.1535635588425
+    },
+    "MLPRegressor": {
+      "mae": 5266.527510178682,
+      "rmse": 7323.757646626063
+    }
+  },
+  "baseline_improvement_pct": {
+    "Naive lag_1": 0.0,
+    "KNeighborsRegressor": 42.06183807565066,
+    "RandomForestRegressor": 46.94354835003294,
+    "MLPRegressor": 28.255818607111166
+  },
+  "training_duration": {
+    "Naive lag_1": {
+      "validation_fit_seconds": 0.0,
+      "holdout_refit_seconds": 0.0,
+      "total_fit_seconds": 0.0
+    },
+    "KNeighborsRegressor": {
+      "validation_fit_seconds": 0.0017934169998170546,
+      "holdout_refit_seconds": 0.0013936249999915162,
+      "total_fit_seconds": 0.003187041999808571
+    },
+    "RandomForestRegressor": {
+      "validation_fit_seconds": 0.06696316699981253,
+      "holdout_refit_seconds": 0.06205308299990975,
+      "total_fit_seconds": 0.12901624999972228
+    },
+    "MLPRegressor": {
+      "validation_fit_seconds": 0.04845529199997145,
+      "holdout_refit_seconds": 0.09706987499998831,
+      "total_fit_seconds": 0.14552516699995977
+    }
+  },
+  "residual_summary": {
+    "Naive lag_1": {
+      "mean": 588.8775510204082,
+      "standard_deviation": 15098.863485588405,
+      "maximum_absolute": 58353.0
+    },
+    "KNeighborsRegressor": {
+      "mean": 648.3449782538183,
+      "standard_deviation": 10849.569467268722,
+      "maximum_absolute": 72875.44957940327
+    },
+    "RandomForestRegressor": {
+      "mean": 564.1009952633456,
+      "standard_deviation": 10040.32498788327,
+      "maximum_absolute": 71768.93627645503
+    },
+    "MLPRegressor": {
+      "mean": 96.38207680946064,
+      "standard_deviation": 12738.305221746368,
+      "maximum_absolute": 74646.97388222434
+    }
+  },
+  "training_diagnostics": {
+    "KNeighborsRegressor": {},
+    "RandomForestRegressor": {},
+    "MLPRegressor": {
+      "iterations": 869,
+      "max_iterations": 1000,
+      "reached_iteration_limit": false
+    }
+  },
+  "readiness": {
+    "uploaded_rows": 739,
+    "clean_daily_rows": 739,
+    "feature_rows": 732,
+    "feature_dates": 732,
+    "training_rows": 468,
+    "validation_rows": 117,
+    "holdout_rows": 147,
+    "validation_start": "2011-03-21",
+    "holdout_start": "2011-07-16",
+    "forecast_ready": true
+  },
+  "activation_verified": true,
+  "api_prediction_status": 200,
+  "api_prediction": {
+    "date": "2011-12-10",
+    "store_id": "uci_online_retail_ii_all_countries",
+    "predicted_units": 57.2,
+    "model_name": "RandomForestRegressor",
+    "data_source": "uci_online_retail_ii"
+  },
+  "dataset_quality": {
+    "dataset_name": "Online Retail II",
+    "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "citation": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D.",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "workbook_size_bytes": 45622278,
+    "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "source_row_count": 1067371,
+    "worksheet_row_counts": {
+      "Year 2009-2010": 525461,
+      "Year 2010-2011": 541910
+    },
+    "exact_duplicate_rows": 34335,
+    "raw_missing_values_by_column": {
+      "Invoice": 0,
+      "StockCode": 0,
+      "Description": 4382,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "Price": 0,
+      "Customer ID": 243007,
+      "Country": 0
+    },
+    "cancellation_rows": 19104,
+    "missing_or_invalid_date_rows": 0,
+    "missing_country_rows": 0,
+    "missing_or_nonpositive_quantity_rows": 22496,
+    "missing_or_negative_price_rows": 5,
+    "retained_transaction_rows": 1010534,
+    "excluded_after_deduplication_rows": 22502,
+    "daily_rows_including_zero_days": 739,
+    "date_start": "2009-12-01",
+    "date_end": "2011-12-09",
+    "countries_in_source": 43,
+    "series_scope": "One all-country daily total; not a physical store or a product series."
+  },
+  "residual_data_path": "data/real_world/online_retail_ii_holdout_residuals.csv"
+}

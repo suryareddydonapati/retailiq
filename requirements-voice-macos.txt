@@ -1,0 +1,3 @@
+# Optional local speech recognition for Apple Silicon Macs (Python 3.11+).
+# Keep this separate from the text Copilot's core requirements.
+mlx-whisper==0.4.3

@@ -1,0 +1,36 @@
+{
+  "dataset_name": "Online Retail II",
+  "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "citation": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D.",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "workbook_size_bytes": 45622278,
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "source_row_count": 1067371,
+  "worksheet_row_counts": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "exact_duplicate_rows": 34335,
+  "raw_missing_values_by_column": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 243007,
+    "Country": 0
+  },
+  "cancellation_rows": 19104,
+  "missing_or_invalid_date_rows": 0,
+  "missing_country_rows": 0,
+  "missing_or_nonpositive_quantity_rows": 22496,
+  "missing_or_negative_price_rows": 5,
+  "retained_transaction_rows": 1010534,
+  "excluded_after_deduplication_rows": 22502,
+  "daily_rows_including_zero_days": 739,
+  "date_start": "2009-12-01",
+  "date_end": "2011-12-09",
+  "countries_in_source": 43,
+  "series_scope": "One all-country daily total; not a physical store or a product series."
+}

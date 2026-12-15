@@ -1,0 +1,77 @@
+# Python environments, caches, and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.mplconfig/
+.ipynb_checkpoints/
+.venv/
+venv/
+.virtualenv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+*.coverage
+coverage.xml
+htmlcov/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+
+# Local or uploaded data, databases, and generated indexes
+data/raw/
+data/uploads/
+data/private/
+data/voice/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# Local model artifacts and generated output
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.npz
+artifacts/studio/
+artifacts/models/
+outputs/*.png
+outputs/*.csv
+outputs/studio/
+backups/
+tmp/
+temp/
+
+# Logs and operating-system/editor files
+*.log
+.DS_Store
+.idea/
+.cursor/
+.codex/
+.agents/
+docs/SESSION_HANDOFF.md
+
+# Keep placeholders for expected generated-output folders
+!artifacts/.gitkeep
+!outputs/.gitkeep
