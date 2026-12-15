@@ -156,4 +156,8 @@ The latest recorded release verification and warning count are in [`docs/CHANGEL
 
 AI-assisted development tools were used during parts of implementation and documentation. The maintainer reviewed the changes and verification results; automated checks and evaluation figures are reported as measured. No AI tool is the project maintainer or runtime dependency.
 
-The repository does not currently include a project license. Choose and add a license before accepting public contributions or granting reuse rights. UCI-derived benchmark data remains subject to its CC BY 4.0 attribution terms above.
+## License
+
+Copyright © 2026 Donapati Surya Reddy. RetailIQ's original code and documentation are available under the [MIT License](LICENSE).
+
+Third-party dependencies and model weights retain their respective licenses. The [UCI Online Retail II benchmark data](#real-world-evaluation-and-provenance) remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [evaluation notes](docs/REAL_WORLD_EVALUATION.md) for the source attribution and transformations.
